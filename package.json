@@ -1,0 +1,24 @@
+{
+  "name": "yahtzee2",
+  "version": "0.0.1",
+  "description": "Classic Yahtzee game with TypeScript, PixiJS, and Vite",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "changelog": "node scripts/update-changelog.js",
+    "changelog:release": "node scripts/update-changelog.js --release"
+  },
+  "keywords": ["yahtzee", "dice", "game", "pixi"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pixi.js": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.0"
+  }
+}
